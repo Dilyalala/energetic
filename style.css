@@ -1,0 +1,553 @@
+body{
+    background-color: rgb(16, 16, 16);
+     font-family: "Science Gothic", sans-serif; 
+}
+
+header{
+    display: flex;
+}
+nav {
+    display: flex;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    gap: 40px;
+    margin-top: 90px;
+   justify-content: space-around;
+   margin-left: 380px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    
+}
+nav a:hover{
+    color: goldenrod;
+    font-size: 35px;
+    transition: 0.3s ease;
+}
+.logos{
+    margin-left: 20px;
+}
+
+.btn{
+        margin-top: 75px;
+        margin-left: 300px;
+        display: flex;
+}
+.bbtnn{
+    padding: 5px 40px;
+    font-size: 20px;
+    height: 50px;
+    margin-right: 60px;
+    background-color: rgb(211, 164, 43);
+    border-radius: 5px;
+     font-family: "Science Gothic", sans-serif;
+     margin-top: 10px;
+     color: rgb(19, 18, 18);
+}
+.bbtnn2{
+    background-color: rgb(19, 18, 18);
+    border: none;
+}
+
+.icons  img{    
+    margin-right: 30px;  
+    margin-top: 10px;  
+}
+
+.info{
+    display: flex;
+    color:goldenrod;
+    margin-top: 100px;
+    margin-left: 100px;
+    line-height: 1.5;
+}
+.info h1{
+    font-size: 50px;
+}
+.info p{
+    font-size: 25px;
+    color: rgb(246, 239, 239);
+    line-height: 1.5;
+}
+
+.imges{
+    margin-top: -100px;
+    margin-left: 190px;
+    border-color: goldenrod;
+   
+    
+}
+.imges img{
+margin-left: -80px;
+border-bottom-right-radius: 60px;
+border-top-left-radius: 60px;
+}
+
+.menu h2{
+   margin-bottom: 10px;
+   margin-right: -90px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 10px;  
+    margin-top: 150px; 
+    transition: transform 0.3s ease;
+}
+.card1:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(176, 167, 167, 0.2);
+}
+.card2{
+    background-color: rgb(168, 160, 137);
+    padding: 30px 20px;
+    border-radius: 4px;
+    margin-top: -53px;
+}
+.card2 img{
+   width: 100%;
+   object-fit: cover;
+}
+.card1{
+     color:rgb(0, 0, 0) ;
+    margin-top: 100px;
+   background: linear-gradient(to bottom, rgb(9, 9, 50), rgb(78, 59, 14) );
+    width: 400px;
+    height: 450px;
+    margin-left: 120px;
+    border-radius: 6px;
+    padding: 85px 45px;
+   
+}
+.card1 h1{
+    margin-left: 80px;  
+    margin-top: 0px;
+}
+
+.card1 h3{
+    margin-top: -30px;
+    margin-left: 80px;
+}
+
+.card1 p{
+    margin-top: -15px;
+    margin-left: 84px;
+    color: rgb(208, 12, 12);
+    font-size: 20px;
+}
+
+.card1 button{
+    margin-left:100px;
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 9px;
+}
+
+.card1 img{
+    border-radius: 4px;
+    border-radius: 20px;
+}
+.menu{
+    position: absolute;
+    color:white;
+    margin-left: 1056px;
+}
+
+button:hover{
+    color: rgb(255, 255, 255);
+   transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.45);
+}
+
+
+
+.map h1{
+    color: white;
+}
+
+.mmm{
+    color: white;
+    margin-top: 105px;
+    margin-left: 1000px;
+}
+
+.end1{
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.138);
+    width: 2300px;
+    height: 160px;
+    margin-top: 120px;
+}
+
+.end1 img{
+    width: 50px;
+    margin-left: 1010px;
+    margin-top: 37px;
+}
+
+.end1 h1{
+    margin-top: 76px;
+}
+
+
+.cards2{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 10px;  
+    margin-top: 150px; 
+     transition: transform 0.6s ease;
+}
+.card11:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(176, 167, 167, 0.2);
+}
+.card22{
+    background-color: rgb(168, 160, 137);
+    padding: 30px 20px;
+    border-radius: 4px;
+    margin-top: -53px;
+}
+.card11{
+     color:rgb(0, 0, 0) ;
+    margin-top: 100px;
+   background: linear-gradient(to bottom, rgb(9, 9, 50), rgb(78, 59, 14) );
+    width: 400px;
+    height: 450px;
+    margin-left: 300px;
+    border-radius: 6px;
+    padding: 85px 45px;
+   
+}
+.card11 h1{
+    margin-left: 80px;
+    margin-top: 0px;
+}
+
+.card11 h3{
+    margin-top: -30px;
+    margin-left: 80px;
+}
+
+.card11 p{
+    margin-top: -15px;
+    margin-left: 82px;
+    color: rgb(208, 12, 12);
+    font-size: 20px;
+}
+
+.card11 button{
+    margin-left:100px;
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 9px;
+}
+
+.card11 img{
+    border-radius: 4px;
+    border-radius: 20px;
+}
+
+.card222{
+    display: flex;
+    align-items: center;
+    color: white;
+    background-color: black;
+    margin-top: 300px;
+}
+
+
+
+.card22 img{
+    width: 100%;
+   
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+.cards3{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 10px;  
+    margin-top: 150px; 
+   
+}
+.card33{
+    background-color: rgb(168, 160, 137);
+    padding: 30px 20px;
+    border-radius: 4px;
+    margin-top: -53px;
+}
+.card33 img{
+   width: 100%;
+   object-fit: cover;
+}
+.card3{
+     color:rgb(0, 0, 0) ;
+    margin-top: 100px;
+   background: linear-gradient(to bottom, rgb(9, 9, 50), rgb(78, 59, 14) );
+    width: 400px;
+    height: 450px;
+    margin-left: 100px;
+    border-radius: 6px;
+    padding: 85px 45px;
+   
+}
+.card3 h1{
+    margin-left: 80px;  
+    margin-top: 0px;
+}
+
+.card3 h3{
+    margin-top: -30px;
+    margin-left: 80px;
+}
+
+.card3 p{
+    margin-top: -15px;
+    margin-left: 84px;
+    color: rgb(208, 12, 12);
+    font-size: 20px;
+}
+
+.card3 button{
+    margin-left:100px;
+    font-size: 30px;
+    background-color: rgb(44, 41, 41);
+    color: white;
+    border-radius: 9px;
+    
+}
+.card3 button:hover{
+      transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(176, 167, 167, 0.2);
+}
+
+.card3 img{
+    border-radius: 4px;
+    border-radius: 20px;
+}
+.menu{
+    position: absolute;
+    color:white;
+    margin-left: 1056px;
+}   
+.ffj{
+    margin-right: 10px;
+}
+
+
+
+
+
+@media (max-width: 480px) {
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  /* ================= HEADER ================= */
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .logos {
+    width: 180px;
+    height: auto;
+    margin: 0;
+  }
+
+  nav {
+    flex-direction: column;
+    margin: 10px 0;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 20px;
+  }
+
+  .btn {
+    flex-direction: column;
+    margin: 10px 0;
+    gap: 10px;
+  }
+
+  .bbtnn {
+    width: 200px;
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .icons {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* ================= HERO ================= */
+  .info {
+    flex-direction: column;
+    margin: 20px 10px;
+    text-align: center;
+  }
+
+  .info h1 {
+    font-size: 26px;
+  }
+
+  .info p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .imges {
+    margin: 20px 0;
+  }
+
+  .imges img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  /* ================= MENU TITLE ================= */
+  .mmm {
+    margin: 40px 0 20px;
+    text-align: center;
+    font-size: 26px;
+  }
+
+  /* ================= CARDS GRID ================= */
+  .cards,
+  .cards2,
+  .cards3 {
+    grid-template-columns: 1fr;
+    margin: 40px auto;
+    width: 100%;
+    gap: 25px;
+  }
+
+  /* ================= CARDS ================= */
+  .card1,
+  .card11,
+  .card3 {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    padding: 25px 15px;
+  }
+
+  .card2,
+  .card22,
+  .card33 {
+    margin-top: 0;
+    padding: 15px;
+  }
+
+  .card1 h1,
+  .card11 h1,
+  .card3 h1 {
+    margin: 10px 0;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .card1 p,
+  .card11 p,
+  .card3 p {
+    margin: 5px 0;
+    font-size: 17px;
+    text-align: center;
+  }
+
+  .card1 button,
+  .card11 button,
+  .card3 button {
+    display: block;
+    margin: 15px auto 0;
+    font-size: 18px;
+    padding: 8px 18px;
+  }
+
+  .card1 img,
+  .card11 img,
+  .card3 img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ================= CATEGORY TITLE ================= */
+  .menu {
+    position: static;
+    margin: 0 0 15px;
+    text-align: center;
+  }
+
+  /* ================= FOOTER ================= */
+  .end1 {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+  }
+ 
+
+  .end1 img {
+    margin: 0;
+  }
+
+  .end1 h1 {
+    margin: 10px 0 0;
+    font-size: 22px;
+  }
+}
+
+
+.rtrt{
+  color: white;
+  font-size: 30px;
+  margin-top: 200px;
+  margin-left: 130px;
+}
+
+.ghgh{
+  margin-top: 30px;
+  margin-left: 1050px;
+}
+.end{
+  background-color: rgb(14, 13, 13);
+}
+
+.map2 button{
+  font-family: "Science Gothic", sans-serif; 
+  font-size: 100px;
+  color: rgb(255, 183, 0);
+  background-color: black;
+  margin-left: 940px;
+  margin-top: 100px;
+  border-radius: 7px;
+}
+
+footer{
+  background-color: gray;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 100px;
+}
